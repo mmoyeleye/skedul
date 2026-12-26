@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #09271e;
+  --color-forest-900: #0f3d2e;
+  --color-forest-800: #14513c;
+  --color-forest-700: #16794f;
+  --color-forest-600: #1c9461;
+  --color-forest-500: #2bb077;
+  --color-forest-100: #e5f2eb;
+  --color-forest-50: #f1f8f4;
+  --color-cream-50: #faf8f3;
+  --color-cream-100: #f3efe6;
+  --color-cream-200: #e8e1d3;
+  --color-gold-600: #c88525;
+  --color-gold-500: #e8a33d;
+  --color-gold-100: #fdf2de;
+  --color-ink-900: #15241e;
+  --color-ink-700: #33463d;
+  --color-ink-500: #63756c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-cream-50);
+  color: var(--color-ink-900);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5ce;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9bb0a4;
+}
+
+.spreadsheet-grid {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.spreadsheet-grid th,
+.spreadsheet-grid td {
+  border-right: 1px solid #e2e8e2;
+  border-bottom: 1px solid #e2e8e2;
+}
+
+.spreadsheet-grid th:last-child,
+.spreadsheet-grid td:last-child {
+  border-right: none;
+}
+
+.bg-school-pattern {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(232, 163, 61, 0.14), transparent 42%),
+    radial-gradient(circle at 88% 8%, rgba(43, 176, 119, 0.16), transparent 38%),
+    linear-gradient(135deg, #09271e 0%, #0f3d2e 55%, #14513c 100%);
+}
+
+.bg-paper-lines {
+  background-image: linear-gradient(to bottom, transparent 39px, rgba(15, 61, 46, 0.06) 40px);
+  background-size: 100% 40px;
+}
